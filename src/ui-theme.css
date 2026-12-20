@@ -1,0 +1,319 @@
+/* Market Desk shared UI design tokens & TradingView-grade panel primitives (T14) */
+:root {
+  --ui-font-sans: Inter, 'Malgun Gothic', system-ui, -apple-system, sans-serif;
+  --ui-font-mono: 'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace;
+  --ui-text-xs: 11px;
+  --ui-text-sm: 12px;
+  --ui-text-md: 13px;
+  --ui-text-lg: 15px;
+
+  --ui-space-1: 4px;
+  --ui-space-2: 8px;
+  --ui-space-3: 12px;
+  --ui-space-4: 16px;
+
+  --ui-radius-sm: 4px;
+  --ui-radius-md: 6px;
+  --ui-radius-lg: 8px;
+
+  --ui-z-sticky: 2;
+  --ui-z-overlay: 35;
+  --ui-z-drawer: 96;
+  --ui-z-toast: 100;
+
+  --ui-bg-hover: rgba(255, 255, 255, 0.045);
+  --ui-bg-active: rgba(247, 191, 105, 0.12);
+  --ui-border-hover: #62738b;
+
+  --ui-ok-text: #5fd3c0;
+  --ui-ok-bg: #12302d;
+  --ui-ok-border: rgba(34, 184, 163, 0.45);
+
+  --ui-warn-text: #f7bf69;
+  --ui-warn-bg: rgba(247, 191, 105, 0.14);
+  --ui-warn-border: rgba(247, 191, 105, 0.45);
+
+  --ui-bad-text: #ff9db0;
+  --ui-bad-bg: #3a1a24;
+  --ui-bad-border: #b42345;
+  --ui-bad-subtle-bg: #2a1b22;
+  --ui-bad-subtle-border: #7f2d42;
+
+  --ui-neutral-bg: #252f3c;
+  --ui-code-bg: #0c121a;
+  --ui-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --ui-shadow-lg: -12px 0 32px rgba(0, 0, 0, 0.5);
+}
+
+
+:root[data-tv-theme="light"] {
+  --ui-bg-hover: rgba(19, 23, 34, 0.05);
+  --ui-bg-active: rgba(41, 98, 255, 0.12);
+  --ui-border-hover: #9598a1;
+
+  --ui-ok-text: #067a67;
+  --ui-ok-bg: #e6f5f2;
+  --ui-ok-border: rgba(8, 153, 129, 0.4);
+
+  --ui-warn-text: #8f4900;
+  --ui-warn-bg: rgba(255, 152, 0, 0.14);
+  --ui-warn-border: rgba(255, 152, 0, 0.4);
+
+  --ui-bad-text: #c92030;
+  --ui-bad-bg: #fdecee;
+  --ui-bad-border: #f23645;
+  --ui-bad-subtle-bg: #fdf2f3;
+  --ui-bad-subtle-border: rgba(242, 54, 69, 0.35);
+
+  --ui-neutral-bg: #eef1f7;
+  --ui-code-bg: #f4f6fa;
+  --ui-shadow-sm: 0 2px 8px rgba(19, 23, 34, 0.12);
+  --ui-shadow-lg: -8px 0 24px rgba(19, 23, 34, 0.14);
+}
+
+/* Prevent accidental text selection while dragging dock resizers */
+body.is-resizing-dock {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Shared semantic status / empty / loading primitives */
+.ui-empty,
+.watchlist-empty,
+.journal-empty {
+  margin: var(--ui-space-2) 0;
+  padding: 18px var(--ui-space-3);
+  border: 1px dashed var(--border, #2b3440);
+  border-radius: var(--ui-radius-md);
+  background: var(--ui-bg-hover);
+  color: var(--muted, #aeb9c8);
+  font-size: var(--ui-text-sm);
+  line-height: 1.55;
+  text-align: center;
+}
+
+.journal-error {
+  margin: var(--ui-space-2) 0;
+  padding: 12px var(--ui-space-3);
+  border: 1px solid var(--ui-bad-subtle-border);
+  border-radius: var(--ui-radius-md);
+  background: var(--ui-bad-subtle-bg);
+  color: var(--ui-bad-text);
+  font-size: var(--ui-text-sm);
+  line-height: 1.5;
+  text-align: center;
+}
+
+[aria-busy="true"] {
+  cursor: progress;
+}
+
+/* Journal panel (bottom dock) */
+.journal-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-2);
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  color: var(--text, #e8edf5);
+}
+
+.journal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ui-space-2);
+  padding-bottom: var(--ui-space-2);
+  border-bottom: 1px solid var(--border, #2b3440);
+}
+
+.journal-title {
+  margin: 0;
+  font-size: var(--ui-text-lg);
+  font-weight: 600;
+}
+
+.journal-status {
+  margin: 0;
+  min-height: 1.3em;
+  font-size: var(--ui-text-sm);
+  color: var(--muted, #aeb9c8);
+}
+
+.journal-status[data-kind="loading"] {
+  color: var(--accent, #f7bf69);
+}
+
+.journal-status[data-kind="error"] {
+  color: var(--ui-bad-text);
+}
+
+.journal-status[data-kind="ok"] {
+  color: var(--ui-ok-text);
+}
+
+.journal-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-2);
+  scrollbar-width: thin;
+  scrollbar-color: var(--sb-thumb, var(--border, #2b3440)) transparent;
+}
+
+.journal-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px var(--ui-space-3);
+  border: 1px solid var(--line, #222b37);
+  border-radius: var(--ui-radius-md);
+  background: var(--surface, #171e28);
+}
+
+.journal-entry:hover {
+  border-color: var(--border, #2b3440);
+}
+
+.journal-entry-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ui-space-2);
+}
+
+.journal-symbol {
+  font-size: var(--ui-text-md);
+  font-weight: 600;
+  color: var(--text, #e8edf5);
+}
+
+.journal-time {
+  font-size: var(--ui-text-xs);
+  color: var(--muted, #aeb9c8);
+  font-variant-numeric: tabular-nums;
+}
+
+.journal-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 6px var(--ui-space-2);
+}
+
+.journal-field {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: var(--ui-radius-sm);
+  background: var(--canvas, #11151c);
+  border: 1px solid var(--line, #222b37);
+  font-size: var(--ui-text-sm);
+}
+
+.journal-label {
+  color: var(--muted, #aeb9c8);
+  font-size: var(--ui-text-xs);
+  flex: none;
+}
+
+.journal-value {
+  color: var(--text, #e8edf5);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.journal-field[data-side="long"] .journal-value {
+  color: var(--ui-ok-text);
+  font-weight: 600;
+}
+
+.journal-field[data-side="short"] .journal-value {
+  color: var(--ui-bad-text);
+  font-weight: 600;
+}
+
+.journal-field[data-quality="degraded"] .journal-value,
+.journal-field[data-quality="stale"] .journal-value {
+  color: var(--ui-warn-text);
+}
+
+.journal-field[data-quality="error"] .journal-value {
+  color: var(--ui-bad-text);
+}
+
+.journal-reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--ui-text-sm);
+}
+
+.journal-reason-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text, #e8edf5);
+  line-height: 1.45;
+}
+
+/* Watchlist refinements */
+.watchlist-panel .watchlist-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: var(--ui-radius-sm);
+  background: var(--ui-neutral-bg);
+  color: var(--muted, #aeb9c8);
+  font-size: var(--ui-text-xs);
+}
+
+.watchlist-panel .watchlist-symbol {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted, #aeb9c8);
+  font-size: var(--ui-text-xs);
+}
+
+.watchlist-panel .watchlist-remove {
+  color: var(--accent, #f7bf69);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.watchlist-panel .watchlist-remove:hover {
+  background: var(--ui-bg-hover);
+  color: var(--ui-bad-text);
+}
+
+/* Detached window refinements */
+.is-detached .detached-bar {
+  border-bottom: 1px solid var(--border, #2b3440);
+  background: var(--panel, #141b25);
+}
+
+.is-detached .detached-symbol {
+  font-size: var(--ui-text-sm);
+  color: var(--muted, #aeb9c8);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.is-detached .detached-panel {
+  background: var(--panel, #141b25);
+  color: var(--text, #e8edf5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

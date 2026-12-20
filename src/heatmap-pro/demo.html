@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MarketDesk Heatmap Pro — 상용급 Bookmap 스타일 히트맵</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #081016;
+      color: #e2ecf5;
+      font-family: "Pretendard", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+    }
+    .shell {
+      display: flex;
+      flex-direction: column;
+      width: 100vw;
+      height: 100vh;
+    }
+    .toolbar {
+      height: 36px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #0b131b;
+      border-bottom: 1px solid rgba(148, 178, 206, 0.22);
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .brand {
+      font-weight: 700;
+      color: #38bdf8;
+      letter-spacing: -0.01em;
+      margin-right: 4px;
+    }
+    .pill {
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: #13212e;
+      border: 1px solid rgba(148, 178, 206, 0.24);
+      color: #cbd5e1;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .pill:hover {
+      border-color: #38bdf8;
+      color: #f8fafc;
+    }
+    .pill.active {
+      border-color: #38bdf8;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+    }
+    .legend {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: #8ca0b5;
+    }
+    .legend-bar {
+      width: 120px;
+      height: 10px;
+      border-radius: 2px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .stage {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2px;
+      background: #060b10;
+      min-height: 0;
+    }
+    .stage.dual {
+      grid-template-columns: 1fr 1fr;
+    }
+    .pane {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      background: #0b141a;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="toolbar">
+      <span class="brand">MarketDesk Heatmap Pro</span>
+      <button class="pill active" id="btnBookmap">Bookmap</button>
+      <button class="pill" id="btnInferno">Inferno</button>
+      <button class="pill" id="btnSides">매수/매도</button>
+      <button class="pill" id="btnFit">자동 맞춤</button>
+      <span id="statusText" style="color:#94a3b8;font-size:11px;"></span>
+      <div class="legend">
+        <span>약</span>
+        <div class="legend-bar" id="legendBar"></div>
+        <span>강</span>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="pane" id="paneA"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { HeatmapProRenderer, mountHeatmapPro, buildLegendGradient } from './index.js';
+
+    const params = new URLSearchParams(location.search);
+    const mode = params.get('mode') || 'marketdesk'; // 'synthetic' | 'marketdesk' | 'sparse' | 'dual'
+    const forceFallback = params.get('fallback') === '1';
+    const openSettingsOnLoad = params.get('settings') === '1';
+
+    function createRng(seed) {
+      let s = seed >>> 0;
+      return () => {
+        s = (s * 1664525 + 1013904223) >>> 0;
+        return s / 4294967296;
+      };
+    }
+
+    function generateSyntheticBookmapData({
+      seed = 42,
+      basePrice = 61600,
+      step = 20,
+      count = 240,
+      intervalMs = 15000,
+      spread = 20,
+      walls = [
+        { price: 62400, qty: 240, start: 0, end: 240 },
+        { price: 62200, qty: 185, start: 0, end: 180 },
+        { price: 61800, qty: 150, start: 40, end: 240 },
+        { price: 60800, qty: 260, start: 0, end: 240 },
+        { price: 60400, qty: 140, start: 20, end: 240 },
+        { price: 59800, qty: 110, start: 0, end: 240 },
+        { price: 63200, qty: 95, start: 0, end: 240 },
+        { price: 64200, qty: 120, start: 0, end: 240 },
+      ],
+    } = {}) {
+      const rand = createRng(seed);
+      const t0 = Date.UTC(2026, 11, 4, 1, 0, 0); // 10:00 KST
+      const snapshots = [];
+      const trades = [];
+      const cvdSeries = [];
+      let mid = basePrice;
+      let cvd = 3200;
+
+      const restingLevels = new Map();
+      const loGrid = Math.floor((basePrice - step * 160) / step) * step;
+      const hiGrid = Math.ceil((basePrice + step * 160) / step) * step;
+      for (let p = loGrid; p <= hiGrid; p += step) {
+        const isCluster = rand() < 0.08;
+        const baseQ = isCluster ? (35 + rand() * 55) : (4 + rand() * 14);
+        restingLevels.set(p, baseQ);
+      }
+
+      for (let i = 0; i < count; i++) {
+        const t = t0 + i * intervalMs;
+        const drift = (basePrice - mid) * 0.035 + (rand() - 0.495) * (step * 4.2);
+        mid = Math.round((mid + drift) / (step / 2)) * (step / 2);
+        mid = Math.max(basePrice - step * 35, Math.min(basePrice + step * 35, mid));
+
+        const bestBid = mid - spread / 2;
+        const bestAsk = mid + spread / 2;
+        const bids = [];
+        const asks = [];
+
+        for (const [p, prevQ] of restingLevels) {
+          const nextQ = Math.max(2, prevQ * 0.96 + (prevQ * (0.04 + (rand() - 0.5) * 0.06)));
+          restingLevels.set(p, nextQ);
+          const dist = Math.abs(p - mid) / step;
+          const nearBoost = 1 + 1.4 * Math.exp(-dist * 0.06);
+          const q = Number((nextQ * nearBoost).toFixed(2));
+          if (p <= bestBid) bids.push([p, q]);
+          else if (p >= bestAsk) asks.push([p, q]);
+        }
+
+        for (const w of walls) {
+          if (i < w.start || i > w.end) continue;
+          const wobble = 0.85 + rand() * 0.3;
+          const qty = Number((w.qty * wobble).toFixed(2));
+          if (w.price <= bestBid) {
+            bids.push([w.price, qty], [w.price - step, qty * 0.45], [w.price + step, qty * 0.4]);
+          } else {
+            asks.push([w.price, qty], [w.price + step, qty * 0.45], [w.price - step, qty * 0.4]);
+          }
+        }
+
+        snapshots.push({ t, mid, bestBid, bestAsk, bids, asks, bucket: step });
+
+        let secBuy = 0;
+        let secSell = 0;
+        const isSweep = rand() < 0.14;
+        const isBuy = rand() < 0.52;
+        const vol = isSweep ? (35 + rand() * 145) : (4 + rand() * 24);
+        const px = isBuy ? bestAsk : bestBid;
+
+        if (isBuy) secBuy += vol;
+        else secSell += vol;
+
+        if (vol > 9 || i % 2 === 0) {
+          trades.push({
+            t,
+            price: px,
+            buyVol: isBuy ? Number(vol.toFixed(2)) : 0,
+            sellVol: isBuy ? 0 : Number(vol.toFixed(2)),
+          });
+        }
+
+        cvd += secBuy - secSell;
+        cvdSeries.push({
+          t,
+          buyVol: Number(secBuy.toFixed(2)),
+          sellVol: Number(secSell.toFixed(2)),
+          delta: Number((secBuy - secSell).toFixed(2)),
+          cvd: Number(cvd.toFixed(2)),
+        });
+      }
+
+      return { snapshots, trades, cvdSeries, bucket: step };
+    }
+
+    async function generateMarketDeskFormatData({ sparse = false } = {}) {
+      const { buildWideDepthColumn, createTradeBubbleAggregator } = await import('/feeds/heatmap-aggregator.mjs');
+      const cfg = sparse
+        ? {
+            seed: 77,
+            basePrice: 52932,
+            step: 5,
+            count: 15,
+            intervalMs: 5000,
+            spread: 1,
+            walls: [
+              { price: 53150, qty: 240, start: 0, end: 15 },
+              { price: 53060, qty: 185, start: 0, end: 15 },
+              { price: 52800, qty: 260, start: 0, end: 15 },
+              { price: 52700, qty: 210, start: 0, end: 15 },
+            ],
+          }
+        : {
+            seed: 99,
+            basePrice: 51600,
+            step: 10,
+            count: 220,
+            intervalMs: 10000,
+            spread: 10,
+            walls: [
+              { price: 52200, qty: 260, start: 0, end: 220 },
+              { price: 51900, qty: 170, start: 0, end: 170 },
+              { price: 51720, qty: 140, start: 30, end: 220 },
+              { price: 51200, qty: 240, start: 0, end: 220 },
+              { price: 50900, qty: 160, start: 0, end: 220 },
+              { price: 54500, qty: 320, start: 0, end: 220 },
+              { price: 48600, qty: 310, start: 0, end: 220 },
+            ],
+          };
+
+      const raw = generateSyntheticBookmapData(cfg);
+      const agg = createTradeBubbleAggregator({ priceStepFn: () => cfg.step });
+      const columns = [];
+      for (let i = 0; i < raw.snapshots.length; i++) {
+        const s = raw.snapshots[i];
+        const col = buildWideDepthColumn({
+          bids: s.bids,
+          asks: s.asks,
+          t: s.t,
+          seq: i + 1,
+          bucket: cfg.step,
+          nearLevels: 110,
+          farStepMult: 20,
+          farDistanceRatio: 0.04,
+          coverNearGap: true,
+        });
+        columns.push(col);
+      }
+      for (const tr of raw.trades) {
+        if (tr.buyVol > 0) agg.addTrade({ t: tr.t, price: tr.price, qty: tr.buyVol, side: 'buy' });
+        if (tr.sellVol > 0) agg.addTrade({ t: tr.t, price: tr.price, qty: tr.sellVol, side: 'sell' });
+      }
+      return {
+        kind: 'snapshot',
+        bucket: cfg.step,
+        columns,
+        bubbles: agg.getRecentBubbles(),
+        cvd: agg.getCvdSeries(),
+      };
+    }
+
+    const stage = document.getElementById('stage');
+    const paneA = document.getElementById('paneA');
+    const legendBar = document.getElementById('legendBar');
+    const statusText = document.getElementById('statusText');
+    legendBar.style.background = buildLegendGradient('bookmap');
+
+    const renderers = [];
+
+    if (mode === 'marketdesk' || mode === 'sparse') {
+      const isSparse = mode === 'sparse';
+      const payload = await generateMarketDeskFormatData({ sparse: isSparse });
+      const handle = mountHeatmapPro(paneA, {
+        symbolLabel: isSparse
+          ? 'BTCUSDT · 초기 수집(15스냅샷) 넓은 가격범위 검증'
+          : 'BTCUSDT · MarketDesk 실형식 (heatmap-aggregator)',
+        palette: 'bookmap',
+        bucket: payload.bucket,
+        tickSize: isSparse ? 1 : 10,
+        persistSettings: false,
+      });
+      handle.ingestEvent(payload);
+      renderers.push(handle.renderer);
+      const m = handle.getMetrics();
+      const vs = handle.renderer.getViewState();
+      const pSpan = Math.round(vs.priceTop - vs.priceBottom);
+      statusText.textContent = `${isSparse ? '초기수집(15열)' : '실형식(220열)'} · 가격폭: ${pSpan} · 백엔드: ${m.backend} · 유효셀: ${m.nonZeroCells}`;
+    } else if (mode === 'dual') {
+      stage.classList.add('dual');
+      const paneB = document.createElement('div');
+      paneB.className = 'pane';
+      stage.appendChild(paneB);
+
+      const spotData = generateSyntheticBookmapData({
+        seed: 17,
+        basePrice: 61610,
+        step: 25,
+        walls: [
+          { price: 58000, qty: 320, start: 0, end: 240 },
+          { price: 56000, qty: 280, start: 0, end: 240 },
+          { price: 53000, qty: 360, start: 0, end: 240 },
+          { price: 65000, qty: 210, start: 0, end: 240 },
+          { price: 62500, qty: 165, start: 0, end: 240 },
+        ],
+      });
+      const perpData = generateSyntheticBookmapData({ seed: 42, basePrice: 61580, step: 20 });
+
+      const rSpot = new HeatmapProRenderer(paneA, { symbolLabel: 'SPOT · BTCUSDT', palette: 'bookmap', bucket: spotData.bucket, tickSize: 25, persistSettings: false });
+      rSpot.setSnapshots(spotData.snapshots);
+      rSpot.setTrades(spotData.trades);
+      rSpot.setCvdSeries(spotData.cvdSeries);
+
+      const rPerp = new HeatmapProRenderer(paneB, { symbolLabel: 'PERPS · BTCUSDT', palette: 'bookmap', bucket: perpData.bucket, tickSize: 20, persistSettings: false });
+      rPerp.setSnapshots(perpData.snapshots);
+      rPerp.setTrades(perpData.trades);
+      rPerp.setCvdSeries(perpData.cvdSeries);
+
+      renderers.push(rSpot, rPerp);
+      statusText.textContent = `Bookmap SPOT+PERPS 듀얼 뷰 · 백엔드: ${rSpot.backendKind}`;
+    } else {
+      const data = generateSyntheticBookmapData({ seed: 42, basePrice: 61580, step: 20 });
+      const r = new HeatmapProRenderer(paneA, { symbolLabel: 'PERPS · BTCUSDT', palette: 'bookmap', bucket: data.bucket, tickSize: 20, persistSettings: false });
+      r.setSnapshots(data.snapshots);
+      r.setTrades(data.trades);
+      r.setCvdSeries(data.cvdSeries);
+      renderers.push(r);
+      const m = r.getMetrics();
+      statusText.textContent = `시뮬레이션 · 백엔드: ${m.backend} · 유효셀: ${m.nonZeroCells}`;
+    }
+
+    if (forceFallback && renderers[0]) {
+      renderers[0].simulateContextLoss('demo-forced-fallback');
+      const m = renderers[0].getMetrics();
+      statusText.textContent = `WebGL 손실 → Canvas2D 폴백 확인 · 백엔드: ${m.backend} · 유효셀: ${m.nonZeroCells}`;
+    }
+
+    if (openSettingsOnLoad && renderers[0]?.controls) {
+      renderers[0].controls.setOpen(true);
+    }
+
+    // Optional URL-driven interactive state for automated visual verification
+    if (params.get('crosshair') === '1' && renderers[0]) {
+      const r = renderers[0];
+      r.crosshair = { x: Math.round(r._cssW * 0.48), y: Math.round(r._cssH * 0.42), insidePlot: true };
+      r.render();
+    }
+    if (params.get('pan') === '1' && renderers[0]) {
+      const r = renderers[0];
+      r.setFollow(false);
+      r.setAutoPrice(false);
+      r.render();
+    }
+
+    const buttons = {
+      btnBookmap: () => {
+        for (const r of renderers) r.setOptions({ palette: 'bookmap', mode: 'size' });
+        legendBar.style.background = buildLegendGradient('bookmap');
+      },
+      btnInferno: () => {
+        for (const r of renderers) r.setOptions({ palette: 'inferno', mode: 'size' });
+        legendBar.style.background = buildLegendGradient('inferno');
+      },
+      btnSides: () => {
+        for (const r of renderers) r.setOptions({ mode: 'sides' });
+      },
+      btnFit: () => {
+        for (const r of renderers) r.fitView();
+      },
+    };
+    for (const [id, fn] of Object.entries(buttons)) {
+      document.getElementById(id)?.addEventListener('click', () => {
+        if (id !== 'btnFit') {
+          document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+          document.getElementById(id).classList.add('active');
+        }
+        fn();
+      });
+    }
+
+    window.__HEATMAP_PRO_RENDERERS__ = renderers;
+    window.__HEATMAP_PRO_READY__ = true;
+    window.__HEATMAP_PRO_METRICS__ = renderers.map(r => r.getMetrics());
+  </script>
+</body>
+</html>

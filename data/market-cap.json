@@ -1,0 +1,3289 @@
+{
+  "fetchedAt": "2026-11-25T02:18:49.719Z",
+  "kr": [
+    {
+      "rank": 1,
+      "symbol": "005930",
+      "name": "삼성전자",
+      "cap": 1007898432019200,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005930",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 2,
+      "symbol": "000660",
+      "name": "SK하이닉스",
+      "cap": 748500239487000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000660",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 3,
+      "symbol": "005935",
+      "name": "삼성전자우",
+      "cap": 109042246487700,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005935",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 4,
+      "symbol": "402340",
+      "name": "SK스퀘어",
+      "cap": 84167510724000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "402340",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 5,
+      "symbol": "373220",
+      "name": "LG에너지솔루션",
+      "cap": 72423000000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "373220",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 6,
+      "symbol": "207940",
+      "name": "삼성바이오로직스",
+      "cap": 61659546732000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "207940",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 7,
+      "symbol": "009150",
+      "name": "삼성전기",
+      "cap": 58037001792000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "009150",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 8,
+      "symbol": "005380",
+      "name": "현대차",
+      "cap": 54325553364000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005380",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 9,
+      "symbol": "105560",
+      "name": "KB금융",
+      "cap": 51784409164000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "105560",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 10,
+      "symbol": "068270",
+      "name": "셀트리온",
+      "cap": 49907775635000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "068270",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 11,
+      "symbol": "032830",
+      "name": "삼성생명",
+      "cap": 44100000000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "032830",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 12,
+      "symbol": "028260",
+      "name": "삼성물산",
+      "cap": 39163470811500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "028260",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 13,
+      "symbol": "055550",
+      "name": "신한지주",
+      "cap": 38930875904300,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "055550",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 14,
+      "symbol": "000270",
+      "name": "기아",
+      "cap": 37011152210400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000270",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 15,
+      "symbol": "006400",
+      "name": "삼성SDI",
+      "cap": 34007093660000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "006400",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 16,
+      "symbol": "012450",
+      "name": "한화에어로스페이스",
+      "cap": 32845886437000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "012450",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 17,
+      "symbol": "086790",
+      "name": "하나금융지주",
+      "cap": 32424646582000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "086790",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 18,
+      "symbol": "012330",
+      "name": "현대모비스",
+      "cap": 31302473872500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "012330",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 19,
+      "symbol": "034730",
+      "name": "SK",
+      "cap": 31248664993000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "034730",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 20,
+      "symbol": "034020",
+      "name": "두산에너빌리티",
+      "cap": 25686501954600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "034020",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 21,
+      "symbol": "329180",
+      "name": "HD현대중공업",
+      "cap": 25190694000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "329180",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 22,
+      "symbol": "035420",
+      "name": "NAVER",
+      "cap": 24142482532800,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "035420",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 23,
+      "symbol": "316140",
+      "name": "우리금융지주",
+      "cap": 23059623584400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "316140",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 24,
+      "symbol": "000810",
+      "name": "삼성화재",
+      "cap": 22591621338000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000810",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 25,
+      "symbol": "066570",
+      "name": "LG전자",
+      "cap": 22103445376600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "066570",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 26,
+      "symbol": "011200",
+      "name": "HMM",
+      "cap": 20845559137000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "011200",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 27,
+      "symbol": "138040",
+      "name": "메리츠금융지주",
+      "cap": 20700857670100,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "138040",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 28,
+      "symbol": "005490",
+      "name": "POSCO홀딩스",
+      "cap": 19929244040500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005490",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 29,
+      "symbol": "033780",
+      "name": "KT&G",
+      "cap": 18924646128800,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "033780",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 30,
+      "symbol": "010120",
+      "name": "LS ELECTRIC",
+      "cap": 17160000000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "010120",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 31,
+      "symbol": "180640",
+      "name": "한진칼",
+      "cap": 16323376237500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "180640",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 32,
+      "symbol": "015760",
+      "name": "한국전력",
+      "cap": 16177494740400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "015760",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 33,
+      "symbol": "010130",
+      "name": "고려아연",
+      "cap": 15779964564000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "010130",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 34,
+      "symbol": "009540",
+      "name": "HD한국조선해양",
+      "cap": 15640858636000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "009540",
+      "asOf": "2026-11-25T11:18:17+09:00"
+    },
+    {
+      "rank": 35,
+      "symbol": "086280",
+      "name": "현대글로비스",
+      "cap": 15187500000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "086280",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 36,
+      "symbol": "096770",
+      "name": "SK이노베이션",
+      "cap": 15130224526000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "096770",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 37,
+      "symbol": "298040",
+      "name": "효성중공업",
+      "cap": 15115092308000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "298040",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 38,
+      "symbol": "024110",
+      "name": "기업은행",
+      "cap": 14903889491610,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "024110",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 39,
+      "symbol": "003670",
+      "name": "포스코퓨처엠",
+      "cap": 14809545630000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "003670",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 40,
+      "symbol": "051910",
+      "name": "LG화학",
+      "cap": 14647910757500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "051910",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 41,
+      "symbol": "042700",
+      "name": "한미반도체",
+      "cap": 14563704160000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "042700",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 42,
+      "symbol": "018260",
+      "name": "삼성에스디에스",
+      "cap": 14508337500000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "018260",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 43,
+      "symbol": "017670",
+      "name": "SK텔레콤",
+      "cap": 14390933551000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "017670",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 44,
+      "symbol": "003550",
+      "name": "LG",
+      "cap": 13773591564400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "003550",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 45,
+      "symbol": "267260",
+      "name": "HD현대일렉트릭",
+      "cap": 13661864165000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "267260",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 46,
+      "symbol": "035720",
+      "name": "카카오",
+      "cap": 13157115147000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "035720",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 47,
+      "symbol": "042660",
+      "name": "한화오션",
+      "cap": 13099172593500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "042660",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 48,
+      "symbol": "010140",
+      "name": "삼성중공업",
+      "cap": 12540000000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "010140",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 49,
+      "symbol": "196170",
+      "name": "알테오젠",
+      "cap": 11781211035300,
+      "venue": "KOSDAQ",
+      "exchange": "kr",
+      "instrument": "196170",
+      "asOf": "2026-11-25T11:18:17+09:00"
+    },
+    {
+      "rank": 50,
+      "symbol": "028050",
+      "name": "삼성E&A",
+      "cap": 11652200000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "028050",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 51,
+      "symbol": "003490",
+      "name": "대한항공",
+      "cap": 11580538153050,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "003490",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 52,
+      "symbol": "030200",
+      "name": "KT",
+      "cap": 11479587751750,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "030200",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 53,
+      "symbol": "278470",
+      "name": "에이피알",
+      "cap": 10838345872500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "278470",
+      "asOf": "2026-11-25T11:18:17+09:00"
+    },
+    {
+      "rank": 54,
+      "symbol": "005830",
+      "name": "DB손해보험",
+      "cap": 10807557585000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005830",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 55,
+      "symbol": "010950",
+      "name": "S-Oil",
+      "cap": 10672848681600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "010950",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 56,
+      "symbol": "323410",
+      "name": "카카오뱅크",
+      "cap": 10258089395500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "323410",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 57,
+      "symbol": "006800",
+      "name": "미래에셋증권",
+      "cap": 10127342601150,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "006800",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 58,
+      "symbol": "307950",
+      "name": "현대오토에버",
+      "cap": 9858921529000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "307950",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 59,
+      "symbol": "003230",
+      "name": "삼양식품",
+      "cap": 9747721410000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "003230",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 60,
+      "symbol": "047810",
+      "name": "한국항공우주",
+      "cap": 9640288082300,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "047810",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 61,
+      "symbol": "259960",
+      "name": "크래프톤",
+      "cap": 9369424870000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "259960",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 62,
+      "symbol": "086520",
+      "name": "에코프로",
+      "cap": 9137735029600,
+      "venue": "KOSDAQ",
+      "exchange": "kr",
+      "instrument": "086520",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 63,
+      "symbol": "247540",
+      "name": "에코프로비엠",
+      "cap": 9135624755200,
+      "venue": "KOSDAQ",
+      "exchange": "kr",
+      "instrument": "247540",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 64,
+      "symbol": "0126Z0",
+      "name": "삼성에피스홀딩스",
+      "cap": 9032546787000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "0126Z0",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 65,
+      "symbol": "272210",
+      "name": "한화시스템",
+      "cap": 8973670977500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "272210",
+      "asOf": "2026-11-25T11:18:17+09:00"
+    },
+    {
+      "rank": 66,
+      "symbol": "277810",
+      "name": "레인보우로보틱스",
+      "cap": 8933634609000,
+      "venue": "KOSDAQ",
+      "exchange": "kr",
+      "instrument": "277810",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 67,
+      "symbol": "267250",
+      "name": "HD현대",
+      "cap": 8807728977500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "267250",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 68,
+      "symbol": "090430",
+      "name": "아모레퍼시픽",
+      "cap": 8604284848900,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "090430",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 69,
+      "symbol": "079550",
+      "name": "LIG디펜스앤에어로스페이스",
+      "cap": 8547000000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "079550",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 70,
+      "symbol": "443060",
+      "name": "HD현대마린솔루션",
+      "cap": 8433173826000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "443060",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 71,
+      "symbol": "047050",
+      "name": "포스코인터내셔널",
+      "cap": 8110040526800,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "047050",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 72,
+      "symbol": "005940",
+      "name": "NH투자증권",
+      "cap": 8104074004750,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005940",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 73,
+      "symbol": "352820",
+      "name": "하이브",
+      "cap": 7724745011200,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "352820",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 74,
+      "symbol": "000150",
+      "name": "두산",
+      "cap": 7673964529000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000150",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 75,
+      "symbol": "161390",
+      "name": "한국타이어앤테크놀로지",
+      "cap": 7643091757300,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "161390",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 76,
+      "symbol": "000720",
+      "name": "현대건설",
+      "cap": 7449700678500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000720",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 77,
+      "symbol": "021240",
+      "name": "코웨이",
+      "cap": 7211200709400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "021240",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 78,
+      "symbol": "071050",
+      "name": "한국금융지주",
+      "cap": 6949031202400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "071050",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 79,
+      "symbol": "326030",
+      "name": "SK바이오팜",
+      "cap": 6946385275000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "326030",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 80,
+      "symbol": "032640",
+      "name": "LG유플러스",
+      "cap": 6493744299600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "032640",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 81,
+      "symbol": "064350",
+      "name": "현대로템",
+      "cap": 6450309516300,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "064350",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 82,
+      "symbol": "000500",
+      "name": "가온전선",
+      "cap": 6387296701500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000500",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 83,
+      "symbol": "011070",
+      "name": "LG이노텍",
+      "cap": 6377584636500,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "011070",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 84,
+      "symbol": "064400",
+      "name": "LG씨엔에스",
+      "cap": 6375095378400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "064400",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    },
+    {
+      "rank": 85,
+      "symbol": "036930",
+      "name": "주성엔지니어링",
+      "cap": 6274951335000,
+      "venue": "KOSDAQ",
+      "exchange": "kr",
+      "instrument": "036930",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 86,
+      "symbol": "078930",
+      "name": "GS",
+      "cap": 6261156363000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "078930",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 87,
+      "symbol": "016360",
+      "name": "삼성증권",
+      "cap": 6117050000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "016360",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 88,
+      "symbol": "000100",
+      "name": "유한양행",
+      "cap": 6051217198200,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "000100",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 89,
+      "symbol": "128940",
+      "name": "한미약품",
+      "cap": 6008354779000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "128940",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 90,
+      "symbol": "039490",
+      "name": "키움증권",
+      "cap": 5132881441200,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "039490",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 91,
+      "symbol": "005387",
+      "name": "현대차2우B",
+      "cap": 5063191546600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "005387",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 92,
+      "symbol": "006260",
+      "name": "LS",
+      "cap": 4898400000000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "006260",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 93,
+      "symbol": "007660",
+      "name": "이수페타시스",
+      "cap": 4896394907300,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "007660",
+      "asOf": "2026-11-25T11:18:23+09:00"
+    },
+    {
+      "rank": 94,
+      "symbol": "271560",
+      "name": "오리온",
+      "cap": 4692067135600,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "271560",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 95,
+      "symbol": "377300",
+      "name": "카카오페이",
+      "cap": 4689271991250,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "377300",
+      "asOf": "2026-11-25T11:18:21+09:00"
+    },
+    {
+      "rank": 96,
+      "symbol": "029780",
+      "name": "삼성카드",
+      "cap": 4686492140950,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "029780",
+      "asOf": "2026-11-25T11:18:20+09:00"
+    },
+    {
+      "rank": 97,
+      "symbol": "175330",
+      "name": "JB금융지주",
+      "cap": 4635067326400,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "175330",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 98,
+      "symbol": "088980",
+      "name": "맥쿼리인프라",
+      "cap": 4607229572660,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "088980",
+      "asOf": "2026-11-25T11:18:19+09:00"
+    },
+    {
+      "rank": 99,
+      "symbol": "241560",
+      "name": "두산밥캣",
+      "cap": 4581919907000,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "241560",
+      "asOf": "2026-11-25T11:18:18+09:00"
+    },
+    {
+      "rank": 100,
+      "symbol": "009830",
+      "name": "한화솔루션",
+      "cap": 4398898004160,
+      "venue": "KOSPI",
+      "exchange": "kr",
+      "instrument": "009830",
+      "asOf": "2026-11-25T11:18:22+09:00"
+    }
+  ],
+  "us": [
+    {
+      "rank": 1,
+      "symbol": "AAPL",
+      "name": "애플",
+      "cap": 5145409680740,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AAPL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 2,
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "cap": 3744658000000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "NVDA",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 3,
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "cap": 3684357903084,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "MSFT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 4,
+      "symbol": "AMZN",
+      "name": "아마존닷컴",
+      "cap": 2728046663221,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AMZN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 5,
+      "symbol": "GOOGL",
+      "name": "알파벳 Class A",
+      "cap": 1873820750000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "GOOGL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 6,
+      "symbol": "TSM",
+      "name": "TSMC ADR",
+      "cap": 1811116371600,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TSM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 7,
+      "symbol": "SPCX",
+      "name": "스페이스X",
+      "cap": 1708633625229,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "SPCX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 8,
+      "symbol": "GOOG",
+      "name": "알파벳 Class C",
+      "cap": 1543039820000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "GOOG",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 9,
+      "symbol": "META",
+      "name": "메타",
+      "cap": 1531304960003,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "META",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 10,
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "cap": 1520546926667,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "TSLA",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 11,
+      "symbol": "AVGO",
+      "name": "브로드컴",
+      "cap": 1437244479754,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AVGO",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 12,
+      "symbol": "LLY",
+      "name": "일라이 릴리",
+      "cap": 1324183298185,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "LLY",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 13,
+      "symbol": "ANT",
+      "name": "앤트로픽",
+      "cap": 1082754800452,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "ANT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 14,
+      "symbol": "WMT",
+      "name": "월마트",
+      "cap": 1049713965147,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "WMT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 15,
+      "symbol": "JPM",
+      "name": "제이피모간체이스",
+      "cap": 842093775304,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "JPM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 16,
+      "symbol": "BRK.B",
+      "name": "버크셔 해서웨이 Class B",
+      "cap": 810290626913,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BRK.B",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 17,
+      "symbol": "SKHY",
+      "name": "SK하이닉스 ADR",
+      "cap": 796308364201,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "SKHY",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 18,
+      "symbol": "V",
+      "name": "비자",
+      "cap": 772871515554,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "V",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 19,
+      "symbol": "MU",
+      "name": "마이크론 테크놀로지",
+      "cap": 712559024685,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "MU",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 20,
+      "symbol": "AMD",
+      "name": "AMD(어드밴스드 마이크로 디바이시스)",
+      "cap": 677798858221,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AMD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 21,
+      "symbol": "JNJ",
+      "name": "존슨앤드존슨",
+      "cap": 665524996138,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "JNJ",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 22,
+      "symbol": "XOM",
+      "name": "엑슨모빌 홀딩스",
+      "cap": 645455367314,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "XOM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 23,
+      "symbol": "MA",
+      "name": "마스터카드",
+      "cap": 564034263248,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "MA",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 24,
+      "symbol": "ABBV",
+      "name": "애브비",
+      "cap": 530779824366,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "ABBV",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 25,
+      "symbol": "ASML",
+      "name": "ASML 홀딩 ADR",
+      "cap": 514941125500,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "ASML",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 26,
+      "symbol": "COST",
+      "name": "코스트코 홀세일",
+      "cap": 483768741597,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "COST",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 27,
+      "symbol": "KO",
+      "name": "코카콜라",
+      "cap": 419951705943,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "KO",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 28,
+      "symbol": "BRK.A",
+      "name": "버크셔 해서웨이 Class A",
+      "cap": 415847178045,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BRK.A",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 29,
+      "symbol": "CVX",
+      "name": "셰브론",
+      "cap": 410242468519,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "CVX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 30,
+      "symbol": "PG",
+      "name": "P&G(프록터 & 갬블)",
+      "cap": 399748058673,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "PG",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 31,
+      "symbol": "PLTR",
+      "name": "팔란티어 테크놀로지스",
+      "cap": 388362802859,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "PLTR",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 32,
+      "symbol": "CSCO",
+      "name": "시스코 시스템즈",
+      "cap": 370550704814,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "CSCO",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 33,
+      "symbol": "HD",
+      "name": "홈디포",
+      "cap": 352930361241,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "HD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 34,
+      "symbol": "MRK",
+      "name": "머크 앤 코",
+      "cap": 349004832050,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "MRK",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 35,
+      "symbol": "ORCL",
+      "name": "오라클",
+      "cap": 340537728324,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "ORCL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 36,
+      "symbol": "BAC",
+      "name": "뱅크오브아메리카",
+      "cap": 335074149331,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BAC",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 37,
+      "symbol": "GE",
+      "name": "GE 에어로스페이스",
+      "cap": 328636911436,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "GE",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 38,
+      "symbol": "UNH",
+      "name": "유나이티드헬스 그룹",
+      "cap": 306332210249,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "UNH",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 39,
+      "symbol": "NVS",
+      "name": "노바티스 ADR",
+      "cap": 291622365753,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "NVS",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 40,
+      "symbol": "INTC",
+      "name": "인텔",
+      "cap": 291262000000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "INTC",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 41,
+      "symbol": "PANW",
+      "name": "팔로 알토 네트웍스",
+      "cap": 289804790000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "PANW",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 42,
+      "symbol": "PM",
+      "name": "필립 모리스 인터내셔널",
+      "cap": 286714702955,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "PM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 43,
+      "symbol": "AZN",
+      "name": "아스트라제네카",
+      "cap": 284155151418,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "AZN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 44,
+      "symbol": "SMFG",
+      "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
+      "cap": 283827053773,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SMFG",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 45,
+      "symbol": "HSBC",
+      "name": "HSBC 홀딩스 ADR",
+      "cap": 280843020848,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "HSBC",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 46,
+      "symbol": "SHEL",
+      "name": "쉘 ADR",
+      "cap": 264855373361,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SHEL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 47,
+      "symbol": "MS",
+      "name": "모간스탠리",
+      "cap": 263826173973,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "MS",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 48,
+      "symbol": "RTX",
+      "name": "RTX",
+      "cap": 263586222241,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "RTX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 49,
+      "symbol": "RY",
+      "name": "로열 뱅크 오브 캐나다",
+      "cap": 262247557761,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "RY",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 50,
+      "symbol": "TMO",
+      "name": "써모 피셔 사이언티픽",
+      "cap": 257738248098,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TMO",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 51,
+      "symbol": "AMAT",
+      "name": "어플라이드 머티어리얼즈",
+      "cap": 256935108146,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AMAT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 52,
+      "symbol": "AMGN",
+      "name": "암젠",
+      "cap": 256356887013,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "AMGN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 53,
+      "symbol": "CAT",
+      "name": "캐터필러",
+      "cap": 247389138290,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "CAT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 54,
+      "symbol": "TM",
+      "name": "토요타자동차 ADR",
+      "cap": 246359485169,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 55,
+      "symbol": "LRCX",
+      "name": "램 리서치",
+      "cap": 245037383360,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "LRCX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 56,
+      "symbol": "WFC",
+      "name": "웰스파고",
+      "cap": 243720227237,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "WFC",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 57,
+      "symbol": "NFLX",
+      "name": "넷플릭스",
+      "cap": 241739405910,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "NFLX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 58,
+      "symbol": "SAP",
+      "name": "SAP ADR",
+      "cap": 240940133430,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SAP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 59,
+      "symbol": "LIN",
+      "name": "린드",
+      "cap": 237268269501,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "LIN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 60,
+      "symbol": "TXN",
+      "name": "텍사스 인스트루먼트",
+      "cap": 236154800467,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "TXN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 61,
+      "symbol": "GS",
+      "name": "골드만삭스",
+      "cap": 232484042590,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "GS",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 62,
+      "symbol": "IBM",
+      "name": "IBM",
+      "cap": 222689364074,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "IBM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 63,
+      "symbol": "GILD",
+      "name": "길리어드 사이언시스",
+      "cap": 221139971490,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "GILD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 64,
+      "symbol": "MUFG",
+      "name": "미쓰비시 UFJ 파이낸셜 그룹 ADR",
+      "cap": 219203863187,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "MUFG",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 65,
+      "symbol": "CRWD",
+      "name": "크라우드 스트라이크 홀딩스",
+      "cap": 217311582418,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "CRWD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 66,
+      "symbol": "ANET",
+      "name": "아리스타 네트웍스",
+      "cap": 212959097588,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "ANET",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 67,
+      "symbol": "BABA",
+      "name": "알리바바 그룹 홀딩 ADR",
+      "cap": 211110035524,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BABA",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 68,
+      "symbol": "DIS",
+      "name": "월트 디즈니",
+      "cap": 209250714627,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "DIS",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 69,
+      "symbol": "AXP",
+      "name": "아메리칸 익스프레스",
+      "cap": 206952469315,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "AXP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 70,
+      "symbol": "MCD",
+      "name": "맥도날드",
+      "cap": 198113777641,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "MCD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 71,
+      "symbol": "VZ",
+      "name": "버라이존",
+      "cap": 195459257526,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "VZ",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 72,
+      "symbol": "PEP",
+      "name": "펩시코",
+      "cap": 194435899007,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "PEP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 73,
+      "symbol": "TTE",
+      "name": "토탈에너지스",
+      "cap": 194397152033,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TTE",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 74,
+      "symbol": "GEV",
+      "name": "GE 버노바",
+      "cap": 190739527613,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "GEV",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 75,
+      "symbol": "TD",
+      "name": "토론토 도미니언 은행",
+      "cap": 190321622911,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TD",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 76,
+      "symbol": "C",
+      "name": "씨티그룹",
+      "cap": 188444520000,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "C",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 77,
+      "symbol": "DELL",
+      "name": "델테크놀로지",
+      "cap": 187742788820,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "DELL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 78,
+      "symbol": "BLK",
+      "name": "블랙록",
+      "cap": 185691639718,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BLK",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 79,
+      "symbol": "ABT",
+      "name": "애보트 래보라토리",
+      "cap": 182529325329,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "ABT",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 80,
+      "symbol": "APH",
+      "name": "암페놀",
+      "cap": 181416619482,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "APH",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 81,
+      "symbol": "WELL",
+      "name": "웰타워",
+      "cap": 179837121816,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "WELL",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 82,
+      "symbol": "NEE",
+      "name": "넥스트에라 에너지",
+      "cap": 177390145624,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "NEE",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 83,
+      "symbol": "TMUS",
+      "name": "T-모바일 US",
+      "cap": 177216301128,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "TMUS",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 84,
+      "symbol": "BHP",
+      "name": "BHP 그룹 ADR",
+      "cap": 176912207079,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "BHP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 85,
+      "symbol": "QCOM",
+      "name": "퀄컴",
+      "cap": 176507200000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "QCOM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 86,
+      "symbol": "KLAC",
+      "name": "KLA",
+      "cap": 174140929438,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "KLAC",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 87,
+      "symbol": "ARM",
+      "name": "암 홀딩스 ADR",
+      "cap": 172869200000,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "ARM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 88,
+      "symbol": "UNP",
+      "name": "유니온 퍼시픽",
+      "cap": 172825848485,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "UNP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 89,
+      "symbol": "SHOP",
+      "name": "쇼피파이",
+      "cap": 170219727408,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "SHOP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 90,
+      "symbol": "DE",
+      "name": "디어",
+      "cap": 165485292869,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "DE",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 91,
+      "symbol": "SAN",
+      "name": "방코 산탄데르 ADR",
+      "cap": 164548290000,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SAN",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 92,
+      "symbol": "PFE",
+      "name": "화이자",
+      "cap": 162217837241,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "PFE",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 93,
+      "symbol": "SONY",
+      "name": "소니 그룹 ADR",
+      "cap": 162141526562,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SONY",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 94,
+      "symbol": "SCHW",
+      "name": "찰스 슈왑",
+      "cap": 162089383577,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "SCHW",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 95,
+      "symbol": "DHR",
+      "name": "다나허",
+      "cap": 161171874408,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "DHR",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 96,
+      "symbol": "COP",
+      "name": "코노코필립스",
+      "cap": 159189592074,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "COP",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 97,
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "cap": 159052980000,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "CRM",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 98,
+      "symbol": "TJX",
+      "name": "TJX 컴퍼니스",
+      "cap": 158242268415,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "TJX",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 99,
+      "symbol": "T",
+      "name": "AT&T",
+      "cap": 154130512147,
+      "venue": "NYSE",
+      "exchange": "us",
+      "instrument": "T",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    },
+    {
+      "rank": 100,
+      "symbol": "ADI",
+      "name": "애널로그 디바이시스",
+      "cap": 151644762272,
+      "venue": "NASDAQ",
+      "exchange": "us",
+      "instrument": "ADI",
+      "asOf": "2026-11-24T16:00:00-05:00"
+    }
+  ],
+  "crypto": [
+    {
+      "rank": 1,
+      "id": "btc-bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "cap": 1187145150886,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "BTCUSDT"
+    },
+    {
+      "rank": 2,
+      "id": "eth-ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "cap": 202269842766,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ETHUSDT"
+    },
+    {
+      "rank": 3,
+      "id": "usdt-tether",
+      "symbol": "USDT",
+      "name": "Tether",
+      "cap": 174640012658,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-USDT"
+    },
+    {
+      "rank": 4,
+      "id": "bnb-binance-coin",
+      "symbol": "BNB",
+      "name": "BNB",
+      "cap": 71065292514,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "BNBUSDT"
+    },
+    {
+      "rank": 5,
+      "id": "usdc-usd-coin",
+      "symbol": "USDC",
+      "name": "USDC",
+      "cap": 69106072706,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "USDCUSDT"
+    },
+    {
+      "rank": 6,
+      "id": "xrp-xrp",
+      "symbol": "XRP",
+      "name": "XRP",
+      "cap": 57928938351,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "XRPUSDT"
+    },
+    {
+      "rank": 7,
+      "id": "sol-solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "cap": 40686019003,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SOLUSDT"
+    },
+    {
+      "rank": 8,
+      "id": "trx-tron",
+      "symbol": "TRX",
+      "name": "TRON",
+      "cap": 29217311250,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "TRXUSDT"
+    },
+    {
+      "rank": 9,
+      "id": "steth-lido-staked-ether",
+      "symbol": "STETH",
+      "name": "Lido Staked Ether",
+      "cap": 16148985640,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 10,
+      "id": "hype-hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "cap": 13940706073,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "HYPEUSDT"
+    },
+    {
+      "rank": 11,
+      "id": "zec-zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "cap": 11863082597,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ZECUSDT"
+    },
+    {
+      "rank": 12,
+      "id": "xmr-monero",
+      "symbol": "XMR",
+      "name": "Monero",
+      "cap": 9496092696,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "XMRUSDT"
+    },
+    {
+      "rank": 13,
+      "id": "doge-dogecoin",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "cap": 9346434407,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "DOGEUSDT"
+    },
+    {
+      "rank": 14,
+      "id": "leo-leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "cap": 8382804105,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 15,
+      "id": "wsteth-wrapped-liquid-staked-ether-20",
+      "symbol": "WSTETH",
+      "name": "Wrapped Liquid Staked Ether 2.0",
+      "cap": 7537898918,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 16,
+      "id": "wbtc-wrapped-bitcoin",
+      "symbol": "WBTC",
+      "name": "Wrapped Bitcoin",
+      "cap": 6906029560,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "WBTCUSDT"
+    },
+    {
+      "rank": 17,
+      "id": "link-chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "cap": 6692406036,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "LINKUSDT"
+    },
+    {
+      "rank": 18,
+      "id": "wbt-whitebit",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
+      "cap": 6661236767,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 19,
+      "id": "wbeth-wrapped-beacon-eth",
+      "symbol": "WBETH",
+      "name": "Wrapped Beacon ETH",
+      "cap": 6420314404,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "WBETHUSDT"
+    },
+    {
+      "rank": 20,
+      "id": "usds-usds",
+      "symbol": "USDS",
+      "name": "Usds",
+      "cap": 6361102334,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "USDSUSDT"
+    },
+    {
+      "rank": 21,
+      "id": "cbbtc-coinbase-wrapped-btc",
+      "symbol": "CBBTC",
+      "name": "Coinbase Wrapped BTC",
+      "cap": 6151680347,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 22,
+      "id": "ada-cardano",
+      "symbol": "ADA",
+      "name": "Cardano",
+      "cap": 5535899372,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ADAUSDT"
+    },
+    {
+      "rank": 23,
+      "id": "dai-dai",
+      "symbol": "DAI",
+      "name": "Dai",
+      "cap": 4599563258,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 24,
+      "id": "xlm-stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
+      "cap": 4335092728,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "XLMUSDT"
+    },
+    {
+      "rank": 25,
+      "id": "usde-ethena-usde",
+      "symbol": "USDE",
+      "name": "Ethena USDe",
+      "cap": 4072966458,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "USDEUSDT"
+    },
+    {
+      "rank": 26,
+      "id": "bch-bitcoin-cash",
+      "symbol": "BCH",
+      "name": "Bitcoin Cash",
+      "cap": 3929734276,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "BCHUSDT"
+    },
+    {
+      "rank": 27,
+      "id": "near-near-protocol",
+      "symbol": "NEAR",
+      "name": "Near Protocol",
+      "cap": 3715551079,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "NEARUSDT"
+    },
+    {
+      "rank": 28,
+      "id": "weeth-wrapped-eeth",
+      "symbol": "WEETH",
+      "name": "Wrapped eETH",
+      "cap": 3700821947,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 29,
+      "id": "weth-weth",
+      "symbol": "WETH",
+      "name": "WETH",
+      "cap": 3668642491,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 30,
+      "id": "ltc-litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "cap": 3051124184,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "LTCUSDT"
+    },
+    {
+      "rank": 31,
+      "id": "cc-canton-network",
+      "symbol": "CC",
+      "name": "Canton Network",
+      "cap": 2902765733,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "CCUSDT"
+    },
+    {
+      "rank": 32,
+      "id": "usd1-usd1",
+      "symbol": "USD1",
+      "name": "USD1",
+      "cap": 2849421358,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "USD1USDT"
+    },
+    {
+      "rank": 33,
+      "id": "uni-uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "cap": 2789306853,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "UNIUSDT"
+    },
+    {
+      "rank": 34,
+      "id": "avax-avalanche",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "cap": 2734133730,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "AVAXUSDT"
+    },
+    {
+      "rank": 35,
+      "id": "toncoin-the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
+      "cap": 2657129063,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 36,
+      "id": "sui-sui",
+      "symbol": "SUI",
+      "name": "Sui",
+      "cap": 2649701993,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SUIUSDT"
+    },
+    {
+      "rank": 37,
+      "id": "usdg-global-dollar",
+      "symbol": "USDG",
+      "name": "Global Dollar",
+      "cap": 2614940251,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-USDG"
+    },
+    {
+      "rank": 38,
+      "id": "pyusd-paypal-usd",
+      "symbol": "PYUSD",
+      "name": "PayPal USD",
+      "cap": 2322635927,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-PYUSD"
+    },
+    {
+      "rank": 39,
+      "id": "hbar-hedera-hashgraph",
+      "symbol": "HBAR",
+      "name": "Hedera Hashgraph",
+      "cap": 2210369825,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "HBARUSDT"
+    },
+    {
+      "rank": 40,
+      "id": "shib-shiba-inu",
+      "symbol": "SHIB",
+      "name": "Shiba Inu",
+      "cap": 2058575759,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SHIBUSDT"
+    },
+    {
+      "rank": 41,
+      "id": "cro-cryptocom-chain",
+      "symbol": "CRO",
+      "name": "Cronos",
+      "cap": 2018192697,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-CRO"
+    },
+    {
+      "rank": 42,
+      "id": "rain-rain-protocol",
+      "symbol": "RAIN",
+      "name": "Rain Protocol",
+      "cap": 2016960902,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 43,
+      "id": "susds-susds",
+      "symbol": "sUSDS",
+      "name": "sUSDS",
+      "cap": 1939747626,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 44,
+      "id": "btw-bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "cap": 1795254259,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "BTWUSDT"
+    },
+    {
+      "rank": 45,
+      "id": "m-memecore",
+      "symbol": "M",
+      "name": "MemeCore ",
+      "cap": 1765794660,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "MUSDT"
+    },
+    {
+      "rank": 46,
+      "id": "qnt-quant",
+      "symbol": "QNT",
+      "name": "Quant",
+      "cap": 1736361779,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "QNTUSDT"
+    },
+    {
+      "rank": 47,
+      "id": "usdf-falcon-finance",
+      "symbol": "USDF",
+      "name": "Falcon USD",
+      "cap": 1709669873,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 48,
+      "id": "tao-bittensor",
+      "symbol": "TAO",
+      "name": "BitTensor",
+      "cap": 1708413244,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "TAOUSDT"
+    },
+    {
+      "rank": 49,
+      "id": "okb-okb",
+      "symbol": "OKB",
+      "name": "OKB",
+      "cap": 1687600706,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 50,
+      "id": "paxg-pax-gold",
+      "symbol": "PAXG",
+      "name": "PAX Gold",
+      "cap": 1588275865,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "PAXGUSDT"
+    },
+    {
+      "rank": 51,
+      "id": "jst-just",
+      "symbol": "JST",
+      "name": "JUST",
+      "cap": 1453724304,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "JSTUSDT"
+    },
+    {
+      "rank": 52,
+      "id": "pepe-pepe",
+      "symbol": "PEPE",
+      "name": "Pepe",
+      "cap": 1442533094,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "PEPEUSDT"
+    },
+    {
+      "rank": 53,
+      "id": "aave-new",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "cap": 1429519525,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "AAVEUSDT"
+    },
+    {
+      "rank": 54,
+      "id": "ondo-ondo",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "cap": 1330533108,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ONDOUSDT"
+    },
+    {
+      "rank": 55,
+      "id": "bfusd-bfusd",
+      "symbol": "BFUSD",
+      "name": "BFUSD",
+      "cap": 1317787984,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "BFUSDUSDT"
+    },
+    {
+      "rank": 56,
+      "id": "ena-ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "cap": 1305961457,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ENAUSDT"
+    },
+    {
+      "rank": 57,
+      "id": "wlfi-official-world-liberty-financial",
+      "symbol": "WLFI",
+      "name": "Official World Liberty Financial",
+      "cap": 1267370702,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "WLFIUSDT"
+    },
+    {
+      "rank": 58,
+      "id": "syrupusdc-syrupusdc",
+      "symbol": "SYRUPUSDC",
+      "name": "SyrupUSDC",
+      "cap": 1241744604,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 59,
+      "id": "vvv-venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "cap": 1215829806,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "VVVUSDT"
+    },
+    {
+      "rank": 60,
+      "id": "mnt-mantle",
+      "symbol": "MNT",
+      "name": "Mantle",
+      "cap": 1175546640,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-MNT"
+    },
+    {
+      "rank": 61,
+      "id": "usdd-usdd",
+      "symbol": "USDD",
+      "name": "USDD",
+      "cap": 1167645304,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 62,
+      "id": "susde-ethena-staked-usde",
+      "symbol": "SUSDE",
+      "name": "Ethena Staked USDe",
+      "cap": 1139075466,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 63,
+      "id": "dot-polkadot",
+      "symbol": "DOT",
+      "name": "Polkadot",
+      "cap": 1107546993,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "DOTUSDT"
+    },
+    {
+      "rank": 64,
+      "id": "icp-internet-computer",
+      "symbol": "ICP",
+      "name": "Internet Computer",
+      "cap": 1104564141,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ICPUSDT"
+    },
+    {
+      "rank": 65,
+      "id": "bgb-bitget-token",
+      "symbol": "BGB",
+      "name": "Bitget Token",
+      "cap": 1070880509,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 66,
+      "id": "ousd-open-usd",
+      "symbol": "OUSD",
+      "name": "Open USD",
+      "cap": 1003388751,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 67,
+      "id": "eth-ethereum-token",
+      "symbol": "WETH",
+      "name": "Binance-Peg Ethereum Token",
+      "cap": 1000834792,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 68,
+      "id": "sky-sky",
+      "symbol": "SKY",
+      "name": "Sky",
+      "cap": 957112348,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SKYUSDT"
+    },
+    {
+      "rank": 69,
+      "id": "jitosol-jito-staked-sol",
+      "symbol": "JITOSOL",
+      "name": "Jito Staked SOL",
+      "cap": 901476132,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 70,
+      "id": "etc-ethereum-classic",
+      "symbol": "ETC",
+      "name": "Ethereum Classic",
+      "cap": 890588505,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ETCUSDT"
+    },
+    {
+      "rank": 71,
+      "id": "wld-worldcoin",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "cap": 882282540,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "WLDUSDT"
+    },
+    {
+      "rank": 72,
+      "id": "xaut-tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "cap": 875338358,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "XAUTUSDT"
+    },
+    {
+      "rank": 73,
+      "id": "agix-singularitynet",
+      "symbol": "AGIX",
+      "name": "Singularity NET",
+      "cap": 864859933,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 74,
+      "id": "wbnb-wrapped-bnb",
+      "symbol": "WBNB",
+      "name": "Wrapped BNB",
+      "cap": 855109598,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 75,
+      "id": "pump-pumpfun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "cap": 847962513,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "PUMPUSDT"
+    },
+    {
+      "rank": 76,
+      "id": "reth-rocket-pool-eth",
+      "symbol": "RETH",
+      "name": "Rocket Pool ETH",
+      "cap": 841418608,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 77,
+      "id": "khype-kinetiq-staked-hype",
+      "symbol": "KHYPE",
+      "name": "Kinetiq Staked HYPE",
+      "cap": 834434479,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 78,
+      "id": "kcs-kucoin-token",
+      "symbol": "KCS",
+      "name": "KuCoin Token",
+      "cap": 812855546,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 79,
+      "id": "night-midnight2",
+      "symbol": "NIGHT",
+      "name": "Midnight",
+      "cap": 808276651,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "NIGHTUSDT"
+    },
+    {
+      "rank": 80,
+      "id": "jlp-jupiter-perpetuals-liquidity-provider-token",
+      "symbol": "JLP",
+      "name": "Jupiter Perpetuals Liquidity Provider Token",
+      "cap": 807424296,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 81,
+      "id": "pol-polygon-ecosystem-token",
+      "symbol": "POL",
+      "name": "Polygon Ecosystem Token",
+      "cap": 800199204,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "POLUSDT"
+    },
+    {
+      "rank": 82,
+      "id": "aster-aster",
+      "symbol": "ASTER",
+      "name": "Aster",
+      "cap": 795992749,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ASTERUSDT"
+    },
+    {
+      "rank": 83,
+      "id": "gt-gatechain-token",
+      "symbol": "GT",
+      "name": "GateToken",
+      "cap": 782752696,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 84,
+      "id": "arb-arbitrum",
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "cap": 760620268,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ARBUSDT"
+    },
+    {
+      "rank": 85,
+      "id": "jup-jupiter-exchange-token",
+      "symbol": "JUP",
+      "name": "Jupiter Exchange Token",
+      "cap": 725486621,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "JUPUSDT"
+    },
+    {
+      "rank": 86,
+      "id": "kas-kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "cap": 723191633,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "KASUSDT"
+    },
+    {
+      "rank": 87,
+      "id": "algo-algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "cap": 714270118,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ALGOUSDT"
+    },
+    {
+      "rank": 88,
+      "id": "lbtc-lombard-staked-btc",
+      "symbol": "LBTC",
+      "name": "Lombard Staked BTC",
+      "cap": 696885625,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 89,
+      "id": "meth-meth",
+      "symbol": "METH",
+      "name": "mETH",
+      "cap": 693384367,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 90,
+      "id": "usdce-usd-coine",
+      "symbol": "USDC.e",
+      "name": "USD Coin.E",
+      "cap": 669150869,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 91,
+      "id": "rndr-render-token",
+      "symbol": "RENDER",
+      "name": "Render",
+      "cap": 656687450,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "RENDERUSDT"
+    },
+    {
+      "rank": 92,
+      "id": "pi2-pi-network",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "cap": 616027921,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 93,
+      "id": "gho-gho",
+      "symbol": "GHO",
+      "name": "GHO",
+      "cap": 598477333,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 94,
+      "id": "lit-lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "cap": 582212705,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "LITUSDT"
+    },
+    {
+      "rank": 95,
+      "id": "inj-injective-protocol",
+      "symbol": "INJ",
+      "name": "Injective Protocol",
+      "cap": 563019443,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "INJUSDT"
+    },
+    {
+      "rank": 96,
+      "id": "bnsol-binance-staked-sol",
+      "symbol": "BNSOL",
+      "name": "Binance Staked SOL",
+      "cap": 560450464,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "BNSOLUSDT"
+    },
+    {
+      "rank": 97,
+      "id": "usd0-usual-usd",
+      "symbol": "USD0",
+      "name": "Usual USD",
+      "cap": 558494983,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 98,
+      "id": "lseth-liquid-staked-ethereum",
+      "symbol": "LSETH",
+      "name": "Liquid Staked Ethereum",
+      "cap": 536507274,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 99,
+      "id": "bdx-beldex",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "cap": 535566906,
+      "asOf": "2026-11-25T02:18:06Z"
+    },
+    {
+      "rank": 100,
+      "id": "pieverse-pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "cap": 520878237,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "PIEVERSEUSDT"
+    },
+    {
+      "rank": 101,
+      "id": "tusd-trueusd",
+      "symbol": "TUSD",
+      "name": "TrueUSD",
+      "cap": 494416320,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "TUSDUSDT"
+    },
+    {
+      "rank": 102,
+      "id": "atom-cosmos",
+      "symbol": "ATOM",
+      "name": "Cosmos",
+      "cap": 483372528,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ATOMUSDT"
+    },
+    {
+      "rank": 103,
+      "id": "stx-stacks",
+      "symbol": "STX",
+      "name": "Stacks",
+      "cap": 482465891,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "STXUSDT"
+    },
+    {
+      "rank": 104,
+      "id": "cake-pancakeswap",
+      "symbol": "CAKE",
+      "name": "PancakeSwap",
+      "cap": 476506211,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "CAKEUSDT"
+    },
+    {
+      "rank": 106,
+      "id": "fil-filecoin",
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "cap": 451192432,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "FILUSDT"
+    },
+    {
+      "rank": 107,
+      "id": "ethfi-etherfi",
+      "symbol": "ETHFI",
+      "name": "Ether.fi",
+      "cap": 443233945,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "ETHFIUSDT"
+    },
+    {
+      "rank": 108,
+      "id": "dash-dash",
+      "symbol": "DASH",
+      "name": "Dash",
+      "cap": 438740030,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "DASHUSDT"
+    },
+    {
+      "rank": 109,
+      "id": "bianrensheng-bianrensheng",
+      "symbol": "币安人生",
+      "name": "币安人生 (BinanceLife)",
+      "cap": 438212351,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "币安人生USDT"
+    },
+    {
+      "rank": 111,
+      "id": "stable-stable",
+      "symbol": "STABLE",
+      "name": "Stable",
+      "cap": 419081266,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "STABLEUSDT"
+    },
+    {
+      "rank": 113,
+      "id": "nexo-nexo",
+      "symbol": "NEXO",
+      "name": "Nexo",
+      "cap": 402813805,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "NEXOUSDT"
+    },
+    {
+      "rank": 114,
+      "id": "vet-vechain",
+      "symbol": "VET",
+      "name": "VeChain",
+      "cap": 397518116,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "VETUSDT"
+    },
+    {
+      "rank": 116,
+      "id": "pyth-pyth-network",
+      "symbol": "PYTH",
+      "name": "Pyth Network",
+      "cap": 377559774,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "PYTHUSDT"
+    },
+    {
+      "rank": 118,
+      "id": "morpho-morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
+      "cap": 363372738,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "MORPHOUSDT"
+    },
+    {
+      "rank": 123,
+      "id": "ray-raydium",
+      "symbol": "RAY",
+      "name": "Raydium",
+      "cap": 330054574,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "RAYUSDT"
+    },
+    {
+      "rank": 124,
+      "id": "apt-aptos",
+      "symbol": "APT",
+      "name": "Aptos",
+      "cap": 321355220,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "APTUSDT"
+    },
+    {
+      "rank": 125,
+      "id": "tia-celestia",
+      "symbol": "TIA",
+      "name": "Celestia",
+      "cap": 315887372,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "TIAUSDT"
+    },
+    {
+      "rank": 127,
+      "id": "luna-terra",
+      "symbol": "LUNC",
+      "name": "Terra Classic",
+      "cap": 297365773,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "LUNCUSDT"
+    },
+    {
+      "rank": 129,
+      "id": "bttc-bittorrent-chain",
+      "symbol": "BTT",
+      "name": "BitTorrent",
+      "cap": 289541696,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-BTT"
+    },
+    {
+      "rank": 130,
+      "id": "bsv-bitcoin-sv",
+      "symbol": "BSV",
+      "name": "Bitcoin SV",
+      "cap": 280850688,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "BSVUSDT"
+    },
+    {
+      "rank": 131,
+      "id": "sun-sun",
+      "symbol": "SUN",
+      "name": "SUN",
+      "cap": 279746463,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SUNUSDT"
+    },
+    {
+      "rank": 132,
+      "id": "crv-curve-dao-token",
+      "symbol": "CRV",
+      "name": "Curve DAO Token",
+      "cap": 276617716,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "CRVUSDT"
+    },
+    {
+      "rank": 133,
+      "id": "fdusd-first-digital-usd",
+      "symbol": "FDUSD",
+      "name": "First Digital USD",
+      "cap": 276393116,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "FDUSDUSDT"
+    },
+    {
+      "rank": 134,
+      "id": "fetch-ai",
+      "symbol": "FET",
+      "name": "Artificial Superintelligence Alliance",
+      "cap": 275024079,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "FETUSDT"
+    },
+    {
+      "rank": 137,
+      "id": "euroc-euro-coin",
+      "symbol": "EURC",
+      "name": "EURC",
+      "cap": 264645029,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-EURC"
+    },
+    {
+      "rank": 138,
+      "id": "pengu-pudgy-penguins",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "cap": 261667935,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "PENGUUSDT"
+    },
+    {
+      "rank": 139,
+      "id": "kite-kite-ai",
+      "symbol": "KITE",
+      "name": "Kite",
+      "cap": 260272481,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "KITEUSDT"
+    },
+    {
+      "rank": 141,
+      "id": "ub-unibase",
+      "symbol": "UB",
+      "name": "Unibase",
+      "cap": 254770961,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "UBUSDT"
+    },
+    {
+      "rank": 142,
+      "id": "spx-spx6900",
+      "symbol": "SPX",
+      "name": "SPX6900",
+      "cap": 249503560,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "crypto",
+      "instrument": "SPXUSDT"
+    },
+    {
+      "rank": 144,
+      "id": "drv7-derive",
+      "symbol": "DRV",
+      "name": "Derive",
+      "cap": 237598736,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "upbit",
+      "instrument": "KRW-DRV"
+    },
+    {
+      "rank": 145,
+      "id": "ff-falcon-finance",
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "cap": 236224660,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "FFUSDT"
+    },
+    {
+      "rank": 147,
+      "id": "xtz-tezos",
+      "symbol": "XTZ",
+      "name": "Tezos",
+      "cap": 229426094,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "XTZUSDT"
+    },
+    {
+      "rank": 148,
+      "id": "strk-starknet",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "cap": 229354816,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "STRKUSDT"
+    },
+    {
+      "rank": 149,
+      "id": "virtual-virtual-protocol",
+      "symbol": "VIRTUAL",
+      "name": "Virtuals Protocol",
+      "cap": 225105758,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "VIRTUALUSDT"
+    },
+    {
+      "rank": 150,
+      "id": "gno-gnosis",
+      "symbol": "GNO",
+      "name": "Gnosis",
+      "cap": 223026112,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "GNOUSDT"
+    },
+    {
+      "rank": 151,
+      "id": "sei-sei",
+      "symbol": "SEI",
+      "name": "Sei",
+      "cap": 217872747,
+      "asOf": "2026-11-25T02:18:06Z",
+      "exchange": "spot",
+      "instrument": "SEIUSDT"
+    }
+  ]
+}

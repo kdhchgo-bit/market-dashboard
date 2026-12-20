@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createMonitor } from '../feeds/alerts.mjs';
+
+test('a saved trendline AND EWO closes on the same bar, independently of its original rules', async t => {
+  const dir = mkdtempSync(join(tmpdir(), 'market-desk-and-'));
+  const file = join(dir, 'alerts.json'), now = Math.floor(Date.now()/60000)*60;
+  const bar = (time, value) => ({ time, open: value, high: value, low: value, close: value, volume: 10 });
+  const bars = Array.from({ length: 45 }, (_, i) => bar(now - (44-i)*60, 99));
+  const load = async () => ({ bars: structuredClone(bars) });
+  const scope = { exchange: 'spot', symbol: 'BTCUSDT', interval: '1m' };
+  let monitor = createMonitor(load, file, 3600000);
+  t.after(() => { monitor.close(); rmSync(dir, { recursive: true }); });
+  monitor.change({ action: 'settings', desktop: false, enabled: false });
+  const drawing = { id: 'trend', tool: 'extended-line', points: [{ time: now-120, price: 100 }, { time: now-60, price: 100 }], style: {}, paneIndex: 0 };
+  monitor.change({ action: 'create', alert: { id: 'trend', scope, title: '추세선', source: {kind: 'drawing', drawingId: 'trend'}, condition: 'crossingUp', policy: 'onTouch', repeat: 'once' }, geometry: {drawing, xs:[-2,-1], refTime: now} });
+  monitor.change({ action: 'create', alert: { id: 'ewo', scope, title: 'EWO 양수', source: {kind:'indicator', instanceId:'ewo-1', plotKey:'ewo', value:0}, condition:'greaterThan' }, study: {id:'ewo'} });
+  const keys = monitor.snapshot().rules.map(r => r.key);
+  monitor.change({ action: 'combine', keys, repeat: 'once' });
+  monitor.change({ action: 'combine', keys, repeat: 'everyTime' });
+  assert.throws(() => monitor.change({ action:'combine', keys: keys.toReversed(), repeat: 'once' }), /이미/);
+  assert.throws(() => monitor.change({ action:'combine', keys: [keys[0], keys[0]] }), /서로 다른/);
+  monitor.change({ action: 'create', alert: {id:'foreign', scope:{...scope, interval:'5m'}, source:{kind:'price',price:100}} });
+  const other = monitor.snapshot().rules.at(-1).key;
+  assert.throws(() => monitor.change({ action:'combine', keys:[keys[0], other] }), /거래소/);
+  for (const key of [...keys,other]) monitor.change({action:'remove',key});
+  monitor.change({ action:'settings', enabled:true });
+  await new Promise(resolve => setImmediate(resolve));
+  bars[bars.length-1] = bar(now, 102);
+  await monitor.poll();
+  assert.equal(monitor.snapshot().history.length, 0);
+  // Three new candles in one fetch: only the crossing bars, not every
+  // positive oscillator bar, may trigger the intersection.
+  bars.push(bar(now+60, 98), bar(now+120, 104), bar(now+180, 103));
+  await monitor.poll();
+  const first = monitor.snapshot();
+  assert.equal(first.rules.find(r => r.alert.repeat === 'once').alert.state, 'triggered');
+  assert.deepEqual(first.history.map(e => e.time).sort(), [now, now, now+120].sort());
+  assert.deepEqual(first.history.map(e => e.value).sort(), [102,102,104].sort());
+  await monitor.poll();
+  monitor.close();
+  monitor = createMonitor(load, file, 3600000);
+  await new Promise(resolve => setImmediate(resolve));
+  await monitor.poll();
+  assert.equal(monitor.snapshot().history.length, 3);
+  bars.push(bar(now+240, 98), bar(now+300, 105), bar(now+360, 102));
+  await monitor.poll();
+  assert.equal(monitor.snapshot().history.length, 4);
+  assert.equal(monitor.snapshot().history[0].time, now+300);
+});

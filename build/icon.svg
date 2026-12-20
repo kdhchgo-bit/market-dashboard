@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Market Desk">
+  <defs>
+    <linearGradient id="md-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151d2b"/>
+      <stop offset="100%" stop-color="#0b1018"/>
+    </linearGradient>
+    <linearGradient id="md-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd584"/>
+      <stop offset="100%" stop-color="#e59e35"/>
+    </linearGradient>
+    <linearGradient id="md-teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#36cfc9"/>
+      <stop offset="100%" stop-color="#1d8f86"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#md-bg)" stroke="#2a3950" stroke-width="6"/>
+  <path d="M40 192 H216" stroke="#243247" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 132 H216" stroke="#1b2638" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M40 76 H216" stroke="#1b2638" stroke-width="2" stroke-dasharray="6 8"/>
+  <!-- Left bar (ascending orderflow step 1) -->
+  <rect x="48" y="138" width="38" height="50" rx="8" fill="#233349"/>
+  <rect x="48" y="144" width="38" height="44" rx="7" fill="#2c4463"/>
+  <!-- Middle bar (emerald/teal step 2) -->
+  <rect x="109" y="96" width="38" height="92" rx="8" fill="url(#md-teal)"/>
+  <!-- Right peak bar (signature Market Desk gold step 3) -->
+  <rect x="170" y="52" width="38" height="136" rx="8" fill="url(#md-gold)"/>
+  <!-- Subtle wick accents -->
+  <rect x="64" y="120" width="6" height="22" rx="3" fill="#4f6d94"/>
+  <rect x="125" y="74" width="6" height="24" rx="3" fill="#5ce1d8"/>
+  <rect x="186" y="34" width="6" height="20" rx="3" fill="#ffe1a3"/>
+</svg>

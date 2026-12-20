@@ -1,0 +1,10 @@
+export const format_none = 0;
+export const format_bold = 1;
+export const format_italic = 2;
+export const align_left = 'left';
+export const align_center = 'center';
+export const align_right = 'right';
+export const align_top = 'top';
+export const align_bottom = 'bottom';
+export const wrap_auto = 'auto';
+export const wrap_none = 'none';

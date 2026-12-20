@@ -1,0 +1,195 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.marketdesk.app",
+  "productName": "Market Desk",
+  "electronVersion": "45.3.4",
+  "directories": {
+    "output": "dist-electron"
+  },
+  "extraMetadata": {
+    "main": "electron/main.mjs"
+  },
+  "asar": true,
+  "asarUnpack": [
+    "**/*.node",
+    "**/*.dll"
+  ],
+  "files": [
+    "index.html",
+    "detached.html",
+    "electron/main.mjs",
+    "electron/preload.cjs",
+    "electron/engine.mjs",
+    "electron/secrets-store.mjs",
+    "electron/window-state.mjs",
+    "electron/tray-log.mjs",
+    "electron/package.json",
+    "market-service.mjs",
+    "feeds/**/*",
+    "shared/**/*",
+    "src/**/*",
+    "vendor/open-dom-heatmap/**/*",
+    "vendor/flowmap-gl/**/*",
+    "vendor/oakscript/**/*",
+    "vendor/lwc-indicators/**/*",
+    "build/icon.ico",
+    "build/icon.png",
+    "build/icon.svg",
+    "THIRD_PARTY_LICENSES.txt",
+    "package.json",
+    "node_modules/**/*",
+    "!data/market-cap.json",
+    "!dist/**/*",
+    "!docs/**/*",
+    "!test/**/*",
+    "!bench/**/*",
+    "!desktop/**/*",
+    "!mcp/**/*",
+    "!server.mjs",
+    "!server/**/*",
+    "!src/desktop-bridge.js",
+    "!src/ws-port.js",
+    "!electron/node_modules/**/*",
+    "!electron/PACKAGING_GUIDE.md",
+    "!feeds/rankings.mjs",
+    "!node_modules/.vite/**/*",
+    "!node_modules/.vite-temp/**/*",
+    "!node_modules/.bin/**/*",
+    "!node_modules/.cache/**/*",
+    "!node_modules/@el4cteo/**/*",
+    "!node_modules/@esbuild/**/*",
+    "!node_modules/@rollup/**/*",
+    "!node_modules/@types/**/*",
+    "!node_modules/electron-builder/**/*",
+    "!node_modules/app-builder-bin/**/*",
+    "!node_modules/openalgo-charts/dist/*.standalone.js",
+    "!node_modules/openalgo-charts/dist/openalgo-charts.trade.mjs",
+    "!node_modules/openalgo-charts/dist/openalgo-charts.webgl.mjs",
+    "!node_modules/pinets/dist/pinets.min.es.js",
+    "!node_modules/pinets/dist/pinets.min.browser.js",
+    "!node_modules/pinets/dist/pinets.min.cjs",
+    "!node_modules/acorn/**/*",
+    "!node_modules/acorn-walk/**/*",
+    "!node_modules/astring/**/*",
+    "!node_modules/fflate/lib/**/*",
+    "!node_modules/fflate/umd/**/*",
+    "!node_modules/fflate/esm/browser.js",
+    "!node_modules/ws/**/*",
+    "!node_modules/**/*.md",
+    "!node_modules/**/*.d.mts",
+    "!node_modules/**/*.d.cts",
+    "!**/*.map",
+    "!**/*.d.ts",
+    "!**/.env",
+    "!**/.env.*",
+    "!**/*.enc",
+    "!**/*.sqlite",
+    "!**/*.sqlite-wal",
+    "!**/*.sqlite-shm",
+    "!**/*.log",
+    "!**/*.log.*",
+    "!_gemini/**/*",
+    "!.fast/**/*",
+    "!src/heatmap-pro/demo.html",
+    "!src/split-chart.js",
+    "!vendor/**/ORIGIN.md",
+    "!electron/package-lock.json",
+    "!data/service-data/**/*",
+    "!data/backfill-cache/**/*",
+    "!data/alerts.local*.json*",
+    "!data/order-history.local*.sqlite*",
+    "!**/*.tmp",
+    "!**/*.bak",
+    "!**/*.corrupt-*",
+    "!.env",
+    "!.env.*",
+    "!data/summaries/**/*",
+    "!data/journal/**/*",
+    "!data/ticks/**/*",
+    "!data/alerts.local*",
+    "!data/order-history.local*",
+    "!data/secrets.enc"
+  ],
+  "extraResources": [
+    {
+      "from": "THIRD_PARTY_LICENSES.txt",
+      "to": "THIRD_PARTY_LICENSES.txt"
+    },
+    {
+      "from": "data/market-cap.json",
+      "to": "data/market-cap.json"
+    },
+    {
+      "from": "node_modules/openalgo-charts/LICENSE",
+      "to": "licenses/openalgo-charts/LICENSE"
+    },
+    {
+      "from": "node_modules/openalgo-charts/NOTICE",
+      "to": "licenses/openalgo-charts/NOTICE"
+    },
+    {
+      "from": "node_modules/pinets/LICENSE",
+      "to": "licenses/pinets/LICENSE"
+    },
+    {
+      "from": "vendor/open-dom-heatmap/LICENSE",
+      "to": "licenses/open-dom-heatmap/LICENSE"
+    },
+    {
+      "from": "node_modules/fflate/LICENSE",
+      "to": "licenses/fflate/LICENSE"
+    },
+    {
+      "from": "vendor/flowmap-gl/LICENSE",
+      "to": "licenses/flowmap-gl/LICENSE"
+    },
+    {
+      "from": "vendor/flowmap-gl/NOTICE",
+      "to": "licenses/flowmap-gl/NOTICE"
+    },
+    {
+      "from": "vendor/oakscript/LICENSE",
+      "to": "licenses/oakscript/LICENSE"
+    },
+    {
+      "from": "vendor/lwc-indicators/LICENSE",
+      "to": "licenses/lwc-indicators/LICENSE"
+    },
+    {
+      "from": "node_modules/acorn/LICENSE",
+      "to": "licenses/acorn/LICENSE"
+    },
+    {
+      "from": "node_modules/acorn-walk/LICENSE",
+      "to": "licenses/acorn-walk/LICENSE"
+    },
+    {
+      "from": "node_modules/astring/LICENSE",
+      "to": "licenses/astring/LICENSE"
+    }
+  ],
+  "win": {
+    "target": [
+      "nsis"
+    ],
+    "executableName": "MarketDesk",
+    "requestedExecutionLevel": "asInvoker",
+    "icon": "build/icon.ico"
+  },
+  "nsis": {
+    "artifactName": "MarketDesk-Setup-${version}.${ext}",
+    "oneClick": false,
+    "perMachine": true,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "uninstallDisplayName": "Market Desk",
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Market Desk",
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeaderIcon": "build/icon.ico",
+    "deleteAppDataOnUninstall": false,
+    "language": "1042"
+  }
+}

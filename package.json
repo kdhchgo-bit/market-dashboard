@@ -1,0 +1,28 @@
+{
+  "name": "market-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "ranks": "node feeds/rankings.mjs",
+    "dev": "npm --prefix electron start",
+    "build": "node build.mjs",
+    "dist": "electron-builder --win --config electron/electron-builder.json --publish never",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "start": "npm --prefix electron start",
+    "service": "node server/server.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "openalgo-charts": "2.7.5",
+    "pinets": "0.13.1",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@el4cteo/fast-anything": "^0.8.6",
+    "electron-builder": "^26.18.0"
+  }
+}

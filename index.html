@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Market Desk</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="/src/ui-theme.css">
+  <link rel="stylesheet" href="/src/split-chart.css">
+  <link rel="stylesheet" href="/src/screener.css">
+  <link rel="stylesheet" href="/src/order-history.css">
+  <link rel="stylesheet" href="/src/bar-replay.css">
+  <link rel="stylesheet" href="/src/heatmap-controls.css">
+  <link rel="stylesheet" href="/src/tpo-settings.css">
+  <link rel="stylesheet" href="/src/tpo-table.css">
+  <link rel="stylesheet" href="/src/shortcuts-quick-interval.css">
+  <link rel="stylesheet" href="/src/tv-theme.css">
+  <script type="importmap">
+    {"imports":{
+      "openalgo-charts":"/vendor/openalgo/openalgo-charts.mjs",
+      "openalgo-charts/widget":"/vendor/openalgo/openalgo-charts.widget.mjs",
+      "openalgo-charts/indicators":"/vendor/openalgo/openalgo-charts.indicators.mjs",
+      "openalgo-charts/transform":"/vendor/openalgo/openalgo-charts.transform.mjs",
+      "openalgo-charts/profile":"/vendor/openalgo/openalgo-charts.profile.mjs",
+      "openalgo-charts/workspace":"/vendor/openalgo/openalgo-charts.workspace.mjs",
+      "openalgo-charts/draw":"/vendor/openalgo/openalgo-charts.draw.mjs"
+    }}
+  </script>
+</head>
+<body>
+  <header class="desk-bar">
+    <span class="brand" title="Market Desk v1.0.0" data-app-version="1.0.0"><span class="brand-mark" aria-hidden="true">▟</span> Market Desk</span>
+    <div id="workspace-menu" class="workspace-menu">
+      <select id="workspace-select" aria-label="작업공간 목록"><option value="">기본 작업공간</option></select>
+      <button type="button" id="workspace-save" title="작업공간 저장 (Ctrl+S)">저장</button>
+      <button type="button" id="workspace-rename">이름 변경</button>
+      <button type="button" id="workspace-delete">삭제</button>
+      <button type="button" id="workspace-export">내보내기</button>
+      <button type="button" id="workspace-import">가져오기</button>
+      <input type="file" id="workspace-file" accept=".json,application/json" hidden>
+    </div>
+    <nav id="markets" aria-label="시장">
+      <button type="button" data-market="crypto" aria-pressed="true">코인</button>
+      <button type="button" data-market="kr" aria-pressed="false">국장</button>
+      <button type="button" data-market="us" aria-pressed="false">미장</button>
+    </nav>
+    <select id="venue" aria-label="코인 거래소와 상품">
+      <option value="crypto">Binance USDⓈ-M</option><option value="spot">Binance 현물</option><option value="upbit">업비트 현물</option>
+    </select>
+    <select id="leaders" aria-label="시가총액 순위" disabled><option value="">시총 순위</option></select>
+    <select id="chart-layout" aria-label="차트 분할">
+      <option value="1x1">1분할</option><option value="1x2">2분할</option><option value="2x2">4분할</option>
+    </select>
+    <label id="chart-time-link" hidden><input type="checkbox">시간축 연동</label>
+    <button type="button" id="footprint" aria-pressed="false">풋프린트</button>
+    <button type="button" id="footprint-options" hidden aria-label="풋프린트 상세 설정" title="풋프린트 스타일·표시 설정 열기 (행 설정 막대의 행 상세 버튼과 같은 창)">풋프린트 설정</button>
+    <button type="button" id="tpo" aria-pressed="false">TPO</button>
+    <button type="button" id="tpo-options" hidden aria-expanded="false" aria-label="TPO 상세 설정" title="TPO 설정">TPO 설정</button>
+    <button type="button" id="heatmap-overlay" aria-pressed="false">히트맵</button>
+    <button type="button" id="heatmap-settings" hidden aria-label="히트맵 상세 설정" title="히트맵 설정">히트맵 설정</button>
+    <button type="button" id="bar-replay-open" aria-expanded="false">봉 리플레이</button>
+    <div id="desk-bar-more-wrap" class="desk-more-wrap" hidden>
+      <button type="button" id="desk-bar-more" class="desk-more-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="desk-bar-more-menu" title="추가 도구">더보기 ▾</button>
+      <div id="desk-bar-more-menu" class="desk-more-menu" role="menu" hidden></div>
+    </div>
+    <div class="actions">
+      <button type="button" id="right-dock-toggle" aria-expanded="true" aria-controls="right-dock">우측 패널</button>
+      <button type="button" id="bottom-dock-toggle" aria-expanded="false" aria-controls="bottom-dock">하단 패널</button>
+      <button type="button" id="shortcuts-open" aria-label="단축키 안내" title="단축키 (?)">?</button>
+      <button type="button" id="settings-open">설정</button>
+    </div>
+  </header>
+  <main class="workspace">
+    <div class="chart-stack">
+      <div id="engine-error-banner" role="alert" hidden>
+        <span id="engine-error-message">시세 엔진 연결에 문제가 발생했습니다.</span>
+        <button type="button" id="network-retry" hidden>연결 다시 시도</button>
+        <button type="button" id="engine-restart">엔진 다시 시작</button>
+      </div>
+      <div class="footprint-controls" id="rows-control" hidden>
+        <label>표시 <select id="footprint-style"><option value="profile">Bid × Ask</option><option value="heatmap">체결 히트맵</option><option value="ladder">델타</option></select></label>
+        <label>가격 묶음 <select id="rows"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select></label>
+        <button type="button" id="footprint-settings" hidden aria-label="풋프린트 상세 설정" title="풋프린트 설정">풋프린트 설정</button>
+      </div>
+      <div id="chart-grid" aria-label="차트 작업공간"></div>
+      <div id="bar-replay-host" hidden></div>
+      <div id="bottom-resizer" class="dock-resizer dock-resizer-h" role="separator" aria-orientation="horizontal" aria-label="하단 패널 크기 조절" aria-valuemin="140" aria-valuemax="720" aria-valuenow="220" tabindex="0" hidden></div>
+      <section id="bottom-dock" class="dock dock-bottom" hidden aria-label="하단 도구 패널" data-max-height="720" data-depth-min-height="360">
+        <div class="dock-head">
+          <div class="dock-tabs" role="tablist" aria-label="하단 패널 탭">
+            <button type="button" id="tab-depth" class="dock-tab" role="tab" data-tab="depth" aria-selected="true" aria-controls="depth">호가 히트맵</button>
+            <button type="button" id="tab-order-history" class="dock-tab" role="tab" data-tab="order-history" aria-selected="false" aria-controls="order-history" tabindex="-1">체결 이력</button>
+            <button type="button" id="tab-strategy-results" class="dock-tab" role="tab" data-tab="strategy-results" aria-selected="false" aria-controls="strategy-results" tabindex="-1">전략 결과</button>
+            <button type="button" id="tab-logs" class="dock-tab" role="tab" data-tab="logs" aria-selected="false" aria-controls="logs-panel" tabindex="-1">로그</button>
+            <button type="button" id="tab-journal" class="dock-tab" role="tab" data-tab="journal" aria-selected="false" aria-controls="journal-panel" tabindex="-1">저널</button>
+          </div>
+          <div class="dock-actions">
+            <button type="button" class="dock-detach" data-detach="bottom">별도 창</button>
+            <button type="button" class="dock-close" data-dock-close>닫기</button>
+          </div>
+        </div>
+        <div class="dock-body">
+          <section id="depth" class="dock-panel" role="tabpanel" data-panel="depth" aria-labelledby="tab-depth" aria-label="호가 히트맵">
+            <div class="depth-head"><strong>호가 히트맵</strong><span id="depth-status" aria-live="polite"></span><a id="book-viewer" href="https://www.cboe.com/markets/us/equities/market-statistics/book-viewer/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" hidden>Cboe 공개 호가창</a></div>
+            <canvas id="depth-canvas" aria-label="시간과 가격별 호가 잔량"></canvas>
+          </section>
+          <section id="order-history" class="dock-panel" role="tabpanel" data-panel="order-history" hidden aria-labelledby="tab-order-history" aria-label="체결·호가 이력"></section>
+          <section id="strategy-results" class="dock-panel" role="tabpanel" data-panel="strategy-results" hidden aria-labelledby="tab-strategy-results" aria-label="전략 백테스트 결과"><div class="strategy-empty" role="status"><p>실행한 전략 결과가 없습니다. 우측 코드 탭에서 전략을 실행하세요.</p><button type="button" id="strategy-open-editor" class="strategy-empty-btn" data-open-editor="true">코드 탭 열기</button></div></section>
+          <section id="logs-panel" class="dock-panel" role="tabpanel" data-panel="logs" hidden aria-labelledby="tab-logs" aria-label="앱 로그"></section>
+          <section id="journal-panel" class="dock-panel" role="tabpanel" data-panel="journal" hidden aria-labelledby="tab-journal" aria-label="AI 판단 저널"></section>
+        </div>
+      </section>
+    </div>
+    <div id="right-resizer" class="dock-resizer dock-resizer-v" role="separator" aria-orientation="vertical" aria-label="우측 패널 크기 조절" aria-valuemin="240" aria-valuemax="560" aria-valuenow="340" tabindex="0"></div>
+    <aside id="right-dock" class="dock dock-right" aria-label="우측 도구 패널">
+      <div class="dock-head">
+        <div class="dock-tabs" role="tablist" aria-label="우측 패널 탭">
+          <button type="button" id="tab-watchlist" class="dock-tab" role="tab" data-tab="watchlist" aria-selected="true" aria-controls="watchlist-panel">관심종목</button>
+          <button type="button" id="tab-screener" class="dock-tab" role="tab" data-tab="screener" aria-selected="false" aria-controls="screener" tabindex="-1">스크리너</button>
+          <button type="button" id="tab-alerts" class="dock-tab" role="tab" data-tab="alerts" aria-selected="false" aria-controls="desk-alerts" tabindex="-1">알림</button>
+          <button type="button" id="tab-editor" class="dock-tab" role="tab" data-tab="editor" aria-selected="false" aria-controls="editor" tabindex="-1">코드</button>
+        </div>
+        <div class="dock-actions">
+          <button type="button" class="dock-detach" data-detach="right">별도 창</button>
+          <button type="button" class="dock-close" data-dock-close>닫기</button>
+        </div>
+      </div>
+      <div class="dock-body">
+        <section id="watchlist-panel" class="dock-panel" role="tabpanel" data-panel="watchlist" aria-labelledby="tab-watchlist" aria-label="관심종목"></section>
+        <section id="screener" class="dock-panel" role="tabpanel" data-panel="screener" hidden aria-labelledby="tab-screener" aria-label="종목 스크리너"></section>
+        <section id="desk-alerts" class="dock-panel" role="tabpanel" data-panel="alerts" hidden aria-labelledby="tab-alerts" aria-label="백그라운드 알림">
+          <div class="editor-head"><h2>백그라운드 알림</h2></div>
+          <div class="alert-settings">
+            <label><input type="checkbox" id="alerts-enabled"> 전체 감시</label>
+            <label><input type="checkbox" id="alerts-desktop"> Windows 알림</label>
+          </div>
+          <p>앱이 켜져 있는 동안 15초마다 시세를 조회합니다. 조건을 저장하면 차트 패널을 닫아도 감시합니다.</p>
+          <button type="button" id="alerts-create" class="primary">차트 알림 설정</button>
+          <button type="button" id="alerts-delta-create" title="풋프린트 봉별 델타 ÷ 총거래량(%)을 조건으로 알립니다. 실체결 봉만 사용합니다.">풋프린트 델타 % 알림</button>
+          <output id="alerts-status" role="status"></output>
+          <h2>등록한 조건</h2><ul id="alerts-list"></ul>
+          <h2>발생 기록</h2><ol id="alerts-history"></ol>
+        </section>
+        <section id="editor" class="dock-panel" role="tabpanel" data-panel="editor" hidden aria-labelledby="tab-editor" aria-label="코드 지표 및 백테스트">
+          <div class="editor-tools">
+            <label for="language">언어</label>
+            <select id="language"><option value="js">JavaScript</option><option value="pine">Pine Script</option><option value="strategy">Pine 전략 백테스트</option></select>
+          </div>
+          <label class="sr-only" for="code">지표 코드</label>
+          <textarea id="code" spellcheck="false" aria-describedby="editor-help"></textarea>
+          <p id="editor-help"></p>
+          <div class="editor-tools">
+            <button type="button" id="run" class="primary">차트에 적용</button>
+            <button type="button" id="study-visible" aria-pressed="false" disabled>지표 표시</button>
+            <button type="button" id="clear">지표 제거</button>
+          </div>
+          <output id="script-status" aria-live="polite"></output>
+        </section>
+      </div>
+    </aside>
+  </main>
+  <footer class="desk-status-bar">
+    <div class="data-status">
+      <span id="status-engine" class="status-engine" role="status" aria-live="polite">● 엔진 연결 중</span>
+      <span id="status-venues" class="status-venues"></span>
+      <span id="quote-status" aria-live="polite"></span>
+      <span id="feed-status" aria-live="polite"></span>
+      <button type="button" id="feed-settings-action" class="status-action-btn" hidden>API 키 설정</button>
+      <span id="footprint-status-badge" class="status-badge" hidden></span>
+      <span id="heatmap-collected-badge" class="status-badge" hidden></span>
+      <button type="button" id="status-storage" class="status-badge status-storage-btn" hidden></button>
+    </div>
+    <select id="tpo-session-mode" hidden aria-label="TPO 세션"><option value="utc">UTC 일</option><option value="kst">KST 일</option></select>
+    <span id="status-clock" class="status-clock"></span>
+  </footer>
+  <div id="toast-host" aria-live="polite"></div>
+  <div id="shortcuts-drawer"></div>
+  <div id="settings-drawer"></div>
+  <script type="module" src="/src/ws-port.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

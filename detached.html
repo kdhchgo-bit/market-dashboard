@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Market Desk</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="/src/ui-theme.css">
+  <link rel="stylesheet" href="/src/screener.css">
+  <link rel="stylesheet" href="/src/order-history.css">
+  <link rel="stylesheet" href="/src/tv-theme.css">
+  <script type="importmap">
+    {"imports":{
+      "openalgo-charts":"/vendor/openalgo/openalgo-charts.mjs",
+      "openalgo-charts/widget":"/vendor/openalgo/openalgo-charts.widget.mjs",
+      "openalgo-charts/indicators":"/vendor/openalgo/openalgo-charts.indicators.mjs",
+      "openalgo-charts/transform":"/vendor/openalgo/openalgo-charts.transform.mjs",
+      "openalgo-charts/profile":"/vendor/openalgo/openalgo-charts.profile.mjs",
+      "openalgo-charts/workspace":"/vendor/openalgo/openalgo-charts.workspace.mjs",
+      "openalgo-charts/draw":"/vendor/openalgo/openalgo-charts.draw.mjs"
+    }}
+  </script>
+</head>
+<body class="is-detached">
+  <header class="desk-bar detached-bar">
+    <span class="brand"><span class="brand-mark" aria-hidden="true">▟</span><strong id="detached-title">Market Desk</strong></span>
+    <span id="detached-symbol" class="detached-symbol" aria-live="polite"></span>
+    <div class="actions">
+      <span id="detached-status" class="detached-status dot-warn" role="status" aria-live="polite">◐ 엔진 연결 중</span>
+    </div>
+  </header>
+  <main id="detached-root" class="detached-root"></main>
+  <script type="module" src="/src/ws-port.js"></script>
+  <script type="module" src="/src/detached.js"></script>
+</body>
+</html>
